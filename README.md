@@ -27,8 +27,16 @@ This repository is documentation-only at this stage.
 
 ## Future Roadmap
 
-1. Define the lab goals, constraints, and documentation structure.
-2. Capture the intended k0s cluster topology and operating assumptions.
-3. Document planned operational workflows for provisioning and cluster changes.
-4. Add runbook outlines for upgrades, recovery, and troubleshooting scenarios.
-5. Introduce implementation artifacts only when they can be backed by real testing evidence.
+Each stage builds on the reviewed output of the previous stage. Planning can begin without a running cluster.
+
+| Stage | Acceptance criteria | Evidence to retain |
+| --- | --- | --- |
+| 1. Scope | Map each planned topic to a goal. List constraints, exclusions and the documentation structure. | Reviewed scope document |
+| 2. Topology | Describe node roles, connections and operating assumptions. Flag decisions still open. | Topology diagram and decision log |
+| 3. Operations | For provisioning and cluster changes, specify prerequisites, expected outcomes, verification and recovery steps. | Reviewed workflow descriptions |
+| 4. Runbooks | Cover upgrades, recovery and troubleshooting. Define success signals, failure signals and recovery steps for each scenario. | Reviewed runbook outlines |
+| 5. Implementation | Resolve relevant design decisions first. Link each artifact to a scenario and a recorded test that meets its acceptance criteria. | Test records with environment, versions, expected and actual results |
+
+Topology, sizing, operating system, provisioning, networking, exposure, storage, observability and version policy remain open.
+
+Redact sensitive data from all evidence. Document review covers stages 1–4. Claims about lab behavior require separate runtime evidence.
